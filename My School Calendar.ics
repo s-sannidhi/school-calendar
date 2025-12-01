@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Obsidian//QuickAdd Calendar Script//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:School/Spring 2026/CS 429 - Computer Organization and Architecture/Assignment A.md-2025-12-01@obsidian.md
+DTSTAMP:20251201T061004Z
+DTSTART;VALUE=DATE:20251201
+SUMMARY:Assignment A
+END:VEVENT
+END:VCALENDAR
